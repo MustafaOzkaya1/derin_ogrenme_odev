@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# OS
+.DS_Store
+
+# Veri setleri (GitHub boyut limiti — yerelde indirin)
+PlantVillage/
+archive (3)/
+
+# Model çıktıları (best_model.pt ~45MB)
+outputs/
+
+# IDE
+.idea/
+.vscode/
+data/plants30
